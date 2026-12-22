@@ -4,7 +4,7 @@ from flask import Flask, request, render_template_string
 app = Flask(__name__)
 
 TEST_USER = "admin"
-TEST_PASS = "testdemo2026"
+TEST_PASS = "5677"
 
 LOGIN_PAGE = """
 <!DOCTYPE html>
