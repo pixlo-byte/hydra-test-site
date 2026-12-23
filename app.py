@@ -3,8 +3,8 @@ from flask import Flask, request, render_template_string
 
 app = Flask(__name__)
 
-TEST_USER = "owner"
-TEST_PASS = "Durganandhan17"
+TEST_USER = "admin"
+TEST_PASS = "12121212"
 
 LOGIN_PAGE = """
 <!DOCTYPE html>
